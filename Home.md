@@ -15,9 +15,24 @@ Welcome to the **EmployeePortal** wiki!
 
 **Employee Portal**
 
+**User Interface**
 * Open browser and type url _http://localhost:3000/_
 
 **Home Page**
+**Add Employee Page**
+You can add an employee by clicking the add employee button
+**Employee List**
+You can view all the employees 
+
+**Endpoints**
+REST API endpoints which provides CRUD functionality for an employee.
+
+POST - _http://localhost:3000/api/employees_
+PUT - _http://localhost:3000/api/employees/:id_
+GET (Employee List) - _http://localhost:3000/api/employees_
+GET (One Employee) - _http://localhost:3000/api/employees/:id_
+DELETE - _http://localhost:3000/api/employees/:id_
+
 
 
 
