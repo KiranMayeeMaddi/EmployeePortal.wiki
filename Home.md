@@ -24,6 +24,12 @@ Open browser and type url _http://localhost:3000/_ <br/>
 You can add an employee by clicking the add employee button <br/>
 
 
+Check for required fields <br/>
+
+Successful Submission
+
+Incorrect format of fields (according to the instructions in ReadMe.md)
+
 **Employee List** <br/>
 You can view all the employees <br/>
 
