@@ -50,7 +50,8 @@ Updation of the Employee List <br/>
 
 
 _**Endpoints**_ <br/>
-REST API endpoints which provides CRUD functionality for an employee. <br/>
+REST API endpoints which provides CRUD functionality for an employee. <br/> 
+We can use postman to check this functionality <br/>
 
 POST - _http://localhost:3000/api/employees_ <br/>
 PUT - _http://localhost:3000/api/employees/:id_ <br/>
