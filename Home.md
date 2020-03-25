@@ -25,11 +25,13 @@ Open browser and type url _http://localhost:3000/_ <br/>
 ![](https://raw.githubusercontent.com/wiki/KiranMayeeMaddi/EmployeePortal/1.png)
 
 **Add Employee Page** <br/>
+Click on New Employee to navigate to this page.
 You can add an employee by clicking the add employee button <br/>
 
 ![](https://raw.githubusercontent.com/wiki/KiranMayeeMaddi/EmployeePortal/2.png)
 
 **Employee List** <br/>
+Click on Employee List to navigate to this page.
 You can view all the employees <br/>
 
 ![](https://raw.githubusercontent.com/wiki/KiranMayeeMaddi/EmployeePortal/8.png)
@@ -54,6 +56,7 @@ Updation of the Employee List <br/>
 _**Endpoints**_ <br/>
 REST API endpoints which provides CRUD functionality for an employee. <br/> 
 We can use postman to check this functionality <br/>
+Download postman from here: _https://www.postman.com/downloads/_
 
 POST: _http://localhost:3000/api/employees_ <br/>
 PUT: _http://localhost:3000/api/employees/:id_ <br/>
