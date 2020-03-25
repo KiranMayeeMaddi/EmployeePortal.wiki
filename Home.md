@@ -7,7 +7,7 @@ Welcome to the **EmployeePortal** wiki!
    * Download the required installer - https://nodejs.org/en/
    * Select "_Recommended for most users_"
    * Install node by double-clicking on the download file and following the steps in the prompt
-   If you face any issues, check - _https://nodejs.org/en/download/package-manager/_
+   If you face any issues, check download instructions here - _https://nodejs.org/en/download/package-manager/_
 3. Install necessary packages <br/>
    Use command - _npm install <package_name>_ <br/>
    Required packages for this project - _express, cors_ <br/>
