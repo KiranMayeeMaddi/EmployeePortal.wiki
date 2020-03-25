@@ -14,4 +14,3 @@ Welcome to the **EmployeePortal** wiki!
 5. Run the server using command - _node app.js_
 
 
-
