@@ -13,25 +13,29 @@ Welcome to the **EmployeePortal** wiki!
 4. Navigate to the project location (../boilerplate)
 5. Run the server using command - _node app.js_
 
-**Employee Portal**
+**Employee Portal** <br/>
 
-**User Interface**
-* Open browser and type url _http://localhost:3000/_
+_**User Interface**_ <br/>
+Open browser and type url _http://localhost:3000/_ <br/>
 
-**Home Page**
-**Add Employee Page**
-You can add an employee by clicking the add employee button
-**Employee List**
-You can view all the employees 
+**Home Page** <br/>
 
-**Endpoints**
-REST API endpoints which provides CRUD functionality for an employee.
+**Add Employee Page** <br/>
+You can add an employee by clicking the add employee button <br/>
 
-POST - _http://localhost:3000/api/employees_
-PUT - _http://localhost:3000/api/employees/:id_
-GET (Employee List) - _http://localhost:3000/api/employees_
-GET (One Employee) - _http://localhost:3000/api/employees/:id_
-DELETE - _http://localhost:3000/api/employees/:id_
+
+**Employee List** <br/>
+You can view all the employees <br/>
+
+
+_**Endpoints**_ <br/>
+REST API endpoints which provides CRUD functionality for an employee. <br/>
+
+POST - _http://localhost:3000/api/employees_ <br/>
+PUT - _http://localhost:3000/api/employees/:id_ <br/>
+GET (Employee List) - _http://localhost:3000/api/employees_ <br/>
+GET (One Employee) - _http://localhost:3000/api/employees/:id_ <br/>
+DELETE - _http://localhost:3000/api/employees/:id_ <br/>
 
 
 
