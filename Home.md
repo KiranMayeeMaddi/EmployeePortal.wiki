@@ -13,4 +13,11 @@ Welcome to the **EmployeePortal** wiki!
 4. Navigate to the project location (../boilerplate)
 5. Run the server using command - _node app.js_
 
+**Employee Portal**
+
+* Open browser and type url _http://localhost:3000/_
+
+**Home Page**
+
+
 
