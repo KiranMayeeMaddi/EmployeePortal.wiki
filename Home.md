@@ -25,7 +25,9 @@ You can add an employee by clicking the add employee button <br/>
 
 Check for required fields <br/>
 
-Successful Submission
+Successful Submission <br/>
+
+Updation of the Employee List <br/>
 
 Incorrect format of fields (according to the requirements in README.md)
 
