@@ -26,9 +26,9 @@ Open browser and type url _http://localhost:3000/_ <br/>
 
 **Add Employee Page** <br/>
 Click on New Employee to navigate to this page.<br/>
-You can add an employee by clicking the add employee button <br/>:
+You can add an employee by clicking the add employee button: <br/>
 
-![](https://raw.githubusercontent.com/wiki/KiranMayeeMaddi/EmployeePortal/2.png)
+![](https://user-images.githubusercontent.com/11155409/77501098-53fe9b80-6e2d-11ea-9fce-91201c22e4a9.png)
 
 **Employee List** <br/>
 Click on Employee List to navigate to this page.<br/>
@@ -42,7 +42,7 @@ Check for required fields: <br/>
 
 Incorrect format of fields (according to the requirements in README.md):
 
-![](https://user-images.githubusercontent.com/11155409/77500928-d6d32680-6e2c-11ea-8010-2b0841f09f22.png)
+![](https://user-images.githubusercontent.com/11155409/77501031-1f8adf80-6e2d-11ea-9511-04657bb9ca57.png)
 
 Successful Submission: <br/>
 
