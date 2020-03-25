@@ -20,6 +20,7 @@ Open browser and type url _http://localhost:3000/_ <br/>
 
 **Home Page** <br/>
 
+![](https://raw.githubusercontent.com/wiki/KiranMayeeMaddi/EmployeePortal/1.png)
 **Add Employee Page** <br/>
 You can add an employee by clicking the add employee button <br/>
 
