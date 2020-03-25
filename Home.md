@@ -11,8 +11,9 @@ Welcome to the **EmployeePortal** wiki!
 3. Install necessary packages <br/>
    Use command: _npm install <package_name>_ <br/>
    Required packages for this project:  _express, cors_ <br/>
-4. Navigate to the project location (../boilerplate)
-5. Run the server using command: _node app.js_
+4. Download or clone Employee Portal repository from here: _https://github.com/KiranMayeeMaddi/EmployeePortal/_
+5. Navigate to the project location from the terminal (../boilerplate)
+6. Run the server using command: _node app.js_
 
 **Employee Portal** <br/>
 
