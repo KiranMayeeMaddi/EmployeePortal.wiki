@@ -21,10 +21,24 @@ Open browser and type url _http://localhost:3000/_ <br/>
 **Home Page** <br/>
 
 ![](https://raw.githubusercontent.com/wiki/KiranMayeeMaddi/EmployeePortal/1.png)
+
 **Add Employee Page** <br/>
 You can add an employee by clicking the add employee button <br/>
 
 ![](https://raw.githubusercontent.com/wiki/KiranMayeeMaddi/EmployeePortal/2.png)
+
+**Employee List** <br/>
+You can view all the employees <br/>
+
+![](https://raw.githubusercontent.com/wiki/KiranMayeeMaddi/EmployeePortal/8.png)
+
+Check for required fields <br/>
+
+![](https://raw.githubusercontent.com/wiki/KiranMayeeMaddi/EmployeePortal/6.png)
+
+Incorrect format of fields (according to the requirements in README.md)
+
+![](https://raw.githubusercontent.com/wiki/KiranMayeeMaddi/EmployeePortal/5.png)
 
 Successful Submission <br/>
 
@@ -32,17 +46,8 @@ Successful Submission <br/>
 
 Updation of the Employee List <br/>
 
-
-Check for required fields <br/>
-
-![](https://raw.githubusercontent.com/wiki/KiranMayeeMaddi/EmployeePortal/6.png)
-
-Incorrect format of fields (according to the requirements in README.md)
-![](https://raw.githubusercontent.com/wiki/KiranMayeeMaddi/EmployeePortal/5.png)
-
-**Employee List** <br/>
-You can view all the employees <br/>
 ![](https://raw.githubusercontent.com/wiki/KiranMayeeMaddi/EmployeePortal/7.png)
+
 
 _**Endpoints**_ <br/>
 REST API endpoints which provides CRUD functionality for an employee. <br/>
